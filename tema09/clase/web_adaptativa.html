@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web adaptativa</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #172033;
+      background: #dceeff;
+      transition: background-color .35s ease, color .35s ease;
+      padding: 24px;
+    }
+    main {
+      width: min(100%, 760px);
+      text-align: center;
+      background: rgba(255,255,255,.82);
+      border-radius: 20px;
+      padding: clamp(24px, 5vw, 56px);
+      box-shadow: 0 12px 35px rgba(20,40,70,.10);
+    }
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: .78rem;
+      font-weight: 700;
+      opacity: .7;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); margin: .4em 0; }
+    p { line-height: 1.6; margin: .7em auto; max-width: 55ch; }
+    .size { display: inline-block; margin-top: 20px; padding: 10px 16px;
+      border-radius: 999px; background: #172033; color: white; font-weight: 700; }
+    .hint { margin-top: 24px; font-size: .9rem; opacity: .7; }
+
+    /* Pantallas pequeñas: hasta 600 px */
+    @media (max-width: 600px) {
+      body { background: #ffe4c7; color: #542b14; }
+      main { background: rgba(255,255,255,.88); border-radius: 14px; }
+      .size { background: #9a4d16; }
+      h1 { font-size: 2rem; }
+    }
+
+    /* Pantallas medianas: de 601 a 1024 px */
+    @media (min-width: 601px) and (max-width: 1024px) {
+      body { background: #d9f4e5; color: #174b35; }
+      .size { background: #176b49; }
+    }
+
+    /* Pantallas grandes: desde 1025 px */
+    @media (min-width: 1025px) {
+      body { background: #dceeff; color: #173c70; }
+      .size { background: #2459a6; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Diseño responsive · CSS media queries</div>
+    <h1 id="titulo">Pantalla grande</h1>
+    <p id="mensaje">El diseño se adapta al espacio disponible. En pantallas grandes usamos este estilo y este mensaje.</p>
+    <div class="size" id="etiqueta">Grande · más de 1024 px</div>
+    <p class="hint">Cambia el tamaño de la ventana del navegador para comprobar cómo se adapta.</p>
+  </main>
+
+  <script>
+    const titulo = document.querySelector("#titulo");
+    const mensaje = document.querySelector("#mensaje");
+    const etiqueta = document.querySelector("#etiqueta");
+
+    function actualizarContenido() {
+      const ancho = window.innerWidth;
+      if (ancho <= 600) {
+        titulo.textContent = "Pantalla pequeña";
+        mensaje.textContent = "En móviles, el contenido se reorganiza y utiliza un estilo pensado para un espacio reducido.";
+        etiqueta.textContent = "Pequeña · hasta 600 px";
+      } else if (ancho <= 1024) {
+        titulo.textContent = "Pantalla mediana";
+        mensaje.textContent = "En tablets y ventanas intermedias, la web adapta su apariencia para aprovechar el espacio disponible.";
+        etiqueta.textContent = "Mediana · 601 a 1024 px";
+      } else {
+        titulo.textContent = "Pantalla grande";
+        mensaje.textContent = "En pantallas grandes usamos este estilo y este mensaje, aprovechando el espacio disponible.";
+        etiqueta.textContent = "Grande · más de 1024 px";
+      }
+    }
+
+    actualizarContenido();
+    window.addEventListener("resize", actualizarContenido);
+  </script>
+</body>
+</html>
