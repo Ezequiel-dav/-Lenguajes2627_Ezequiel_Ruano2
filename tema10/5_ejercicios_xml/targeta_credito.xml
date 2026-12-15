@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE tarjeta_credito 
+[   <!ELEMENT tarjeta_credito (tarjeta+)>
+    <!ELEMENT tarjeta (titular, numero, fechaCaducidad)>
+    <!ELEMENT titular (#PCDATA)>
+    <!ELEMENT numero (#PCDATA)>
+    <!ELEMENT fechaCaducidad (#PCDATA)>
+]>
+<tarjeta_credito>
+    <tarjeta>
+        <titular>Ezequiel Ruano Osuna</titular>
+        <numero>4532 0151 1283 0366</numero>
+        <fechaCaducidad>08/29</fechaCaducidad>
+    </tarjeta>
+</tarjeta_credito>

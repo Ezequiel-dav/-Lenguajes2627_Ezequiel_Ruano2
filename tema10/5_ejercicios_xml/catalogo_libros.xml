@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE catalogo 
+[   <!ELEMENT catalogo (libro+)>
+    <!ELEMENT libro (titulo, autor, resumen)>
+    <!ELEMENT titulo (#PCDATA)>
+    <!ELEMENT autor (#PCDATA)>
+    <!ELEMENT titulocap (#PCDATA)>
+    <!ELEMENT texto (#PCDATA)>
+    <!ELEMENT resumen (#PCDATA)>
+]>
+<catalogo>
+<libro>
+    <titulo>La Celestina</titulo>
+    <autor>Fernando de Rojas</autor>
+    <resumen>cuenta cómo la obsesión amorosa, la codicia y la manipulación desencadenan una cadena de muertes trágicas</resumen>
+</libro>
+<libro>
+    <titulo>Lazarillo de tormes</titulo>
+    <autor>Fernando de Rojas</autor>
+    <resumen>novela española anónima de 1554, contada en primera persona como una carta a 
+        «Vuestra Merced», que inaugura la novela picaresca con una crítica irónica a la sociedad y al clero del siglo XVI</resumen>
+</libro>
+</catalogo>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE menu 
+[   <!ELEMENT menu (plato+)>
+    <!ELEMENT plato (nombre, categoria, precio, descripcion)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT categoria (#PCDATA)>
+    <!ELEMENT precio (#PCDATA)>
+    <!ELEMENT descripcion (#PCDATA)>
+]>
+<menu>
+    <plato>
+        <nombre>Salmorejo cordobes</nombre>
+        <categoria>Entrante</categoria>
+        <precio>8.50</precio>
+        <descripcion>Crema fría tradicional de tomate, pan de telera, aceite de oliva virgen extra, jamón ibérico y huevo duro</descripcion>
+    </plato>
+    <plato>
+        <nombre>Flamenquin casero</nombre>
+        <categoria>Principal</categoria>
+        <precio>13.00</precio>
+        <descripcion>Rollo de cinta de lomo de cerdo relleno de jamón serrano, empanado y frito, acompañado de patatas fritas</descripcion>
+    </plato>
+</menu>

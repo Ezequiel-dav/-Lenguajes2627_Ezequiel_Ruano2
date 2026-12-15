@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE agenda 
+[   <!ELEMENT agenda (contacto+)>
+    <!ELEMENT contacto (nombre, telefono, correo, notas?)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT telefono (#PCDATA)>
+    <!ELEMENT correo (#PCDATA)>
+    <!ELEMENT notas (#PCDATA)>
+]>
+<agenda>
+    <contacto>
+        <nombre>Ana García</nombre>
+        <telefono>+34 612 345 678</telefono>
+        <correo>ana.garcia@ejemplo.com</correo>
+        <notas>Compañera de trabajo del departamento de diseño</notas>
+    </contacto>
+    <contacto>
+        <nombre>Carlos López</nombre>
+        <telefono>+34 698 765 432</telefono>
+        <correo>carlos.lopez@ejemplo.com</correo>
+    </contacto>
+</agenda>

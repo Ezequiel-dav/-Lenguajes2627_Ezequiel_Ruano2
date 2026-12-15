@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+
+<!DOCTYPE DNI 
+[   <!ELEMENT DNI (documento+)>
+    <!ELEMENT documento (nombre, apellidos, sexo, nacionalidad, emision, valided, nacimiento, numSoporte)>
+    <!ELEMENT nombre (#PCDATA)>
+    <!ELEMENT apellidos (#PCDATA)>
+    <!ELEMENT sexo (#PCDATA)>
+    <!ELEMENT nacionalidad (#PCDATA)>
+    <!ELEMENT emision (#PCDATA)>
+    <!ELEMENT valided (#PCDATA)>
+    <!ELEMENT nacimiento (#PCDATA)>
+    <!ELEMENT numSoporte (#PCDATA)>
+]>
+<DNI>
+    <documento>
+        <nombre>Ezequiel</nombre>
+        <apellidos>Ruano Osuna</apellidos>
+        <sexo>Hombre</sexo>
+        <nacionalidad>España</nacionalidad>
+        <emision>02/09/20</emision>
+        <valided>19/04/30</valided>
+        <nacimiento>España</nacimiento>
+        <numSoporte>9846534</numSoporte>
+    </documento>
+</DNI>
